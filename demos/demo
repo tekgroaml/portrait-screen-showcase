@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ "$#" -eq 0 ]; then exec "$root/app" --help; fi
+action=$1
+shift
+case "$action" in
+    check|run|start) exec "$root/app" "$action" "$@" --shape rect --panels 1 --input none --view showcase --data-source demo ;;
+    *) exec "$root/app" "$action" "$@" ;;
+esac

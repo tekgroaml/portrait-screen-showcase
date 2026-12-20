@@ -1,0 +1,125 @@
+{
+  "manifest_version": 1,
+  "contract_version": 1,
+  "id": "portrait-screen-showcase",
+  "version": "0.1.0",
+  "name": "TEKGROAML Portrait Showcase",
+  "release_status": "preview",
+  "command": {
+    "entrypoint": [
+      "./app"
+    ]
+  },
+  "topology": "single-panel",
+  "panel_count": 1,
+  "default_view": "showcase",
+  "views": [
+    {
+      "id": "showcase",
+      "data_sources": [
+        "demo"
+      ]
+    },
+    {
+      "id": "pc",
+      "data_sources": [
+        "demo"
+      ]
+    },
+    {
+      "id": "home",
+      "data_sources": [
+        "demo"
+      ]
+    },
+    {
+      "id": "frame",
+      "data_sources": [
+        "demo"
+      ]
+    },
+    {
+      "id": "printer",
+      "data_sources": [
+        "demo"
+      ]
+    },
+    {
+      "id": "storage",
+      "data_sources": [
+        "demo"
+      ]
+    }
+  ],
+  "content_modes": [],
+  "layouts": [],
+  "capabilities": {
+    "multi_instance": true,
+    "read_only": true
+  },
+  "runtime": {
+    "renderer": "python-gtk-cairo",
+    "platform": "linux",
+    "desktop": "Bookworm/labwc Wayland with GTK layer-shell",
+    "graphical_session_required": true,
+    "output_targeting_required": true,
+    "output_scale": 1,
+    "output_transform": "normal",
+    "dependencies": [
+      "python3",
+      "python3-gi",
+      "python3-gi-cairo",
+      "python3-cairo",
+      "gir1.2-gtk-3.0",
+      "gir1.2-gtklayershell-0.1",
+      "wlr-randr"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "portrait-720",
+      "topology": "single-panel",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel": 1,
+          "shape": "rect",
+          "input": "none",
+          "min_viewport": {
+            "width": 720,
+            "height": 1280
+          }
+        }
+      ],
+      "views": [
+        "showcase",
+        "pc",
+        "home",
+        "frame",
+        "printer",
+        "storage"
+      ],
+      "data_sources": [
+        "demo"
+      ],
+      "content_modes": [],
+      "layout_ids": [],
+      "signal_mode": {
+        "width": 720,
+        "height": 1280,
+        "refresh_hz": 60,
+        "accepted_refresh_hz": [
+          60,
+          60.398998
+        ]
+      }
+    }
+  ],
+  "verification": {
+    "status": "software-preview",
+    "hardware_verified": false,
+    "notes": [
+      "Visual simulation only. No sensor, printer or battery control."
+    ]
+  }
+}

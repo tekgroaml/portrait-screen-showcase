@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "intro_seconds": 3,
+  "effect_seconds": 10,
+  "stages": [
+    {
+      "view": "pc",
+      "title": "PC CASE",
+      "subtitle": "System performance at a glance",
+      "accent": "39E9FF"
+    },
+    {
+      "view": "home",
+      "title": "SMART HOME",
+      "subtitle": "Room comfort and energy use",
+      "accent": "FFB359"
+    },
+    {
+      "view": "frame",
+      "title": "ART FRAME",
+      "subtitle": "A gallery for your desk",
+      "accent": "F88CCC"
+    },
+    {
+      "view": "printer",
+      "title": "3D PRINTING",
+      "subtitle": "From the first layer to the last",
+      "accent": "FF753B"
+    },
+    {
+      "view": "storage",
+      "title": "ENERGY STORAGE",
+      "subtitle": "Follow the flow of solar power",
+      "accent": "88F68D"
+    }
+  ]
+}
